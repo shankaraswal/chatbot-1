@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --custom-light: #cfe3b9;
+  --custom-dark: #2d4a22;
+}
+
+.bg-custom-light {
+  background-color: var(--custom-light);
+}
+
+.text-custom-dark {
+  color: var(--custom-dark);
+}
